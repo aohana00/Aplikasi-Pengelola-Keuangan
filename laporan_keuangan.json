@@ -1,0 +1,17 @@
+{
+  "saldo": 19994000.0,
+  "transaksi": [
+    {
+      "tanggal": "02/02/2026 14:00",
+      "jenis": "Pemasukan",
+      "keterangan": "Gaji",
+      "jumlah": 20000000.0
+    },
+    {
+      "tanggal": "02/02/2026 14:01",
+      "jenis": "Pengeluaran",
+      "keterangan": "-",
+      "jumlah": 6000.0
+    }
+  ]
+}
